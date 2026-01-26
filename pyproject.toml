@@ -9,4 +9,6 @@ dependencies = [
     "strawberry-graphql>=0.289.5",
     "uvicorn>=0.30.0",
     "httpx>=0.25.0",
+    "pymongo>=4.0.0",
+    "uuid>=1.30",
 ]
