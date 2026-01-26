@@ -1,0 +1,12 @@
+[project]
+name = "graphql-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.128.0",
+    "strawberry-graphql>=0.289.5",
+    "uvicorn>=0.30.0",
+    "httpx>=0.25.0",
+]
