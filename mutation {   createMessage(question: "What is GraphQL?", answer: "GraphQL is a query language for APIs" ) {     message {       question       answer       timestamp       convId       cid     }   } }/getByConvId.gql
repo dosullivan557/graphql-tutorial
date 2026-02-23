@@ -1,0 +1,9 @@
+{
+  getByConvId(convId: "6ca13efe-d32b-40be-b47d-a2667d550929") {
+    question
+    answer
+    cid
+    convId
+    timestamp
+  }
+}

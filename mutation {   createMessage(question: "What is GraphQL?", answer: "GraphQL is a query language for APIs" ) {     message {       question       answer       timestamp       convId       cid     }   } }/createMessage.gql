@@ -1,0 +1,11 @@
+mutation {
+  createMessage(question: "What is GraphQL?", answer: "GraphQL is a query language for APIs", convId: "a" ) {
+    message {
+      question
+      answer
+      timestamp
+      convId
+      cid
+    }
+  }
+}
